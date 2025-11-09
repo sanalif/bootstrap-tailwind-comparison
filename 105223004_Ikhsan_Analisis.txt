@@ -1,0 +1,29 @@
+Analisis Perbandingan Bootstrap 5 dan Tailwind CSS 
+1. Perbedaan Pengembangan 
+    Saat membuat halaman dengan Bootstrap 5, saya merasa lebih cepat dan praktis karena 
+    Bootstrap sudah menyediakan komponen dan layout siap pakai. Cukup pakai kelas yang 
+    sudah ada, halaman langsung tampak rapi tanpa perlu banyak styling manual. 
+
+    Kalau pakai Tailwind CSS, saya harus menulis banyak kelas utilitas untuk setiap 
+    elemen agar tampil sesuai keinginan. Proses awalnya memang lebih lambat, tapi saya 
+    mendapatkan fleksibilitas penuh dalam mengatur desain sesuai kebutuhan tanpa dibatasi 
+    template. 
+
+2. Ukuran File dan Kustomisasi 
+    File HTML dengan Bootstrap 5 terlihat lebih bersih dan ringkas karena banyak styling yang 
+    sudah otomatis dari framework. Kelas yang digunakan sedikit dan mudah dibaca. 
+
+    Kalau file HTML dengan Tailwind CSS lebih “berat” dari segi jumlah kelas karena 
+    setiap properti styling ditulis satu per satu menggunakan utility class. Walaupun begitu, 
+    pendekatan ini memberi kebebasan lebih besar dalam kustomisasi tanpa harus menulis CSS 
+    tambahan. 
+
+3. Kesimpulan dan Pilihan Framework 
+    - Saya akan memilih Bootstrap 5 untuk proyek yang butuh pengembangan cepat, 
+    konsistensi desain, dan tidak terlalu memerlukan kustomisasi rumit. Cocok untuk 
+    prototyping dan aplikasi yang butuh stabilitas cepat. 
+
+    - Saya akan memilih Tailwind CSS ketika ingin kontrol penuh pada tampilan, desain 
+    yang unik, dan siap meluangkan waktu untuk membuat halaman yang sangat custom. 
+    Tailwind bagus untuk proyek yang mengutamakan detail desain dan performa CSS 
+    yang optimal.

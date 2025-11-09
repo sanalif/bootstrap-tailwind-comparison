@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portofolio Tailwind CSS</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+
+    <!-- Container utama -->
+    <div class="container mx-auto p-4">
+        <header class="text-center mb-8">
+            <nav class="bg-gray-100 mb-4 px-4 py-3 shadow">
+                <div class="container mx-auto flex items-center justify-between">
+                    <a href="#" class="text-blue-600 font-bold text-xl">Portofolio</a>
+                </div>
+            </nav>
+
+            <h1 class="text-4xl font-extrabold text-blue-600">Portofolio Saya</h1>
+            <p class="mt-2 text-lg text-gray-700">Selamat datang di halaman portofolio berbasis Tailwind CSS.</p>
+        </header>
+
+        <!-- Bagian Bio -->
+        <section id="bio" class="mb-10">
+            <h2 class="text-2xl font-semibold mb-6">Tentang Saya</h2>
+            <div class="md:flex md:items-center md:space-x-6">
+
+                <!-- Foto Profil -->
+                <div class="md:w-1/3 mb-6 md:mb-0">
+                    <img src="foto.jpg" alt="Foto Profil" class="rounded-full shadow-lg mx-auto md:mx-0 object-cover" />
+                </div>
+
+                <!-- Teks Bio -->
+                <div class="md:w-2/3">
+                    <h2 class="text-3xl font-bold text-blue-600">I.N Alif</h2>
+                    <p class="text-gray-700 mt-2">
+                        Saya adalah seorang pengembang web yang tertarik dalam pengembangan aplikasi front-end dan back-end. Saya suka mengeksplorasi teknologi terbaru dan bersemangat menciptakan antarmuka yang menarik, responsif, serta mudah digunakan oleh pengguna.
+                    </p>
+                    <p class="text-gray-700 mt-2">
+                        Selain itu, saya menikmati proses pemecahan masalah dan mengoptimalkan performa aplikasi agar berjalan efisien dan lancar. Di waktu luang, saya juga suka belajar desain grafis dan berkontribusi dalam komunitas developer untuk terus mengasah kemampuan saya.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+            <!-- Bagian Galeri -->
+        <section id="galeri" class="mb-10">
+            <h2 class="text-2xl font-semibold mb-6">Galeri Proyek</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+
+                <!-- Item galeri -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300">
+                    <img src="foto.jpg" alt="Proyek 1" class="w-full" />
+                    <div class="p-4">
+                        <h5 class="font-bold text-lg mb-2">Proyek 1</h5>
+                        <p class="text-gray-700 text-sm">Deskripsi singkat proyek pertama.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300">
+                    <img src="foto.jpg" alt="Proyek 2" class="w-full" />
+                    <div class="p-4">
+                        <h5 class="font-bold text-lg mb-2">Proyek 2</h5>
+                        <p class="text-gray-700 text-sm">Deskripsi singkat proyek kedua.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300">
+                    <img src="foto.jpg" alt="Proyek 3" class="w-full" />
+                    <div class="p-4">
+                        <h5 class="font-bold text-lg mb-2">Proyek 3</h5>
+                        <p class="text-gray-700 text-sm">Deskripsi singkat proyek ketiga.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300">
+                    <img src="foto.jpg" alt="Proyek 4" class="w-full" />
+                    <div class="p-4">
+                        <h5 class="font-bold text-lg mb-2">Proyek 4</h5>
+                        <p class="text-gray-700 text-sm">Deskripsi singkat proyek keempat.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300">
+                    <img src="foto.jpg" alt="Proyek 5" class="w-full" />
+                    <div class="p-4">
+                        <h5 class="font-bold text-lg mb-2">Proyek 5</h5>
+                        <p class="text-gray-700 text-sm">Deskripsi singkat proyek kelima.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300">
+                    <img src="foto.jpg" alt="Proyek 6" class="w-full" />
+                    <div class="p-4">
+                        <h5 class="font-bold text-lg mb-2">Proyek 6</h5>
+                        <p class="text-gray-700 text-sm">Deskripsi singkat proyek keenam.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+            <!-- Bagian Kontak -->
+        <section id="kontak" class="mb-10">
+            <h2 class="text-2xl font-semibold mb-6">Hubungi Saya</h2>
+            <div class="md:flex md:space-x-6">
+
+                <!-- Formulir -->
+                <form class="md:w-1/2 space-y-6" action="#" method="POST">
+                    <div>
+                        <label for="nama" class="block text-gray-700 text-sm font-bold mb-2">Nama</label>
+                        <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required
+                        class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline focus:ring-2 focus:ring-blue-400" />
+                    </div>
+
+                    <div>
+                        <label for="email" class="block text-gray-700 text-sm font-bold mb-2">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Masukkan email Anda" required
+                        class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline focus:ring-2 focus:ring-blue-400" />
+                    </div>
+
+                    <div>
+                        <label for="pesan" class="block text-gray-700 text-sm font-bold mb-2">Pesan</label>
+                        <textarea id="pesan" name="pesan" rows="4" placeholder="Tulis pesan Anda" required
+                        class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline focus:ring-2 focus:ring-blue-400"></textarea>
+                    </div>
+
+                    <button type="submit"
+                        class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline focus:ring-2 focus:ring-blue-400">
+                        Kirim
+                    </button>
+                </form>
+
+                <!-- Info kontak tambahan -->
+                <div class="md:w-1/2 mt-8 md:mt-0">
+                    <h3 class="text-xl font-semibold mb-4">Info Kontak</h3>
+                    <p><strong>Email:</strong> sundanesia001@email.com</p>
+                    <p><strong>Telepon:</strong> +62 123 456 789</p>
+                    <p><strong>Alamat:</strong> Jakarta, Indonesia</p>
+                </div>
+            </div>
+        </section>
+
+        <footer class="text-center py-4 px-4 border-t border-gray-300 text-gray-600">
+            &copy; 2025 I.N Alif. Semua hak dilindungi.
+        </footer>
+    </div>
+
+</body>
+</html>
